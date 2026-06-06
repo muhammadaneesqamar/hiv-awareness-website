@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About HIV: Virology, Immunology & Progression | HIV Awareness Hub</title>
+  <meta name="description" content="Learn the scientific facts about HIV (virology and immune system mechanics), the difference between HIV and AIDS, symptoms, and treatment progression.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <span class="logo-ribbon">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width: 28px; height: 28px; color: var(--red);">
+            <path d="M12 2c-3.3 0-6 2.7-6 6 0 2.5 1.5 4.7 3.7 5.6L5.3 21c-.3.5-.1 1.1.4 1.4.2.1.4.1.6.1.4 0 .8-.2 1-.5l3.7-6.2 3.7 6.2c.2.3.6.5 1 .5.2 0 .4 0 .6-.1.5-.3.7-.9.4-1.4l-4.4-7.4c2.2-.9 3.7-3.1 3.7-5.6 0-3.3-2.7-6-6-6zm0 8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+          </svg>
+        </span>
+        <span class="logo-text">HIV Awareness Hub</span>
+      </a>
+
+      <nav class="nav-menu">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+        <div class="nav-item"><a href="about.html" class="nav-link active">About HIV</a></div>
+        <div class="nav-item"><a href="plastic.html" class="nav-link">Plastics & HIV</a></div>
+        <div class="nav-item"><a href="prevention.html" class="nav-link">Prevention</a></div>
+        <div class="nav-item"><a href="research.html" class="nav-link">Research & Library</a></div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <svg class="moon-icon" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+          <svg class="sun-icon" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.46 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" clip-rule="evenodd"></path></svg>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle mobile menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside class="mobile-nav">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="about.html" class="mobile-nav-link active">About HIV</a>
+    <a href="plastic.html" class="mobile-nav-link">Plastics & HIV</a>
+    <a href="prevention.html" class="mobile-nav-link">Prevention</a>
+    <a href="research.html" class="mobile-nav-link">Research & Library</a>
+    <a href="contact.html" class="mobile-nav-link">Contact</a>
+  </aside>
+
+  <main style="padding-top: var(--header-height);">
+    <!-- PAGE HERO -->
+    <section class="section" style="background: radial-gradient(circle at 10% 20%, var(--teal-light) 0%, transparent 40%); padding-bottom: 40px;">
+      <div class="container" style="max-width: 900px; text-align: center;">
+        <span class="badge badge-teal">Biological & Virology Science</span>
+        <h1 style="font-size: 2.75rem; margin-bottom: 20px;">What is HIV?</h1>
+        <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.8;">Human Immunodeficiency Virus (HIV) is a retrovirus that attacks helper cells in the human immune system. Let's break down the basic biological mechanisms, look at how helper T-cells react, and review the clinical differences between HIV and AIDS.</p>
+      </div>
+    </section>
+
+    <!-- IMMUNOLOGY WORKINGS -->
+    <section class="section-alt">
+      <div class="container immunology-grid">
+        <div class="immunology-content">
+          <span class="badge badge-primary">How the Virus Behaves</span>
+          <h3>HIV & The Immune System</h3>
+          <p>The human immune system depends on T-lymphocytes (specifically CD4+ helper T-cells) to coordinate defenses against infections. HIV targets these CD4 cells, turning them into factories that replicate the virus and eventually destroy the host cells.</p>
+          
+          <ul class="bullet-list">
+            <li class="bullet-item">
+              <span class="bullet-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </span>
+              <div class="bullet-text">
+                <h4>1. Attachment & Fusion</h4>
+                <p>Gp120 glycoproteins on the envelope of HIV bind specifically to CD4 receptors on the surface of helper T-cells, fusing membranes to inject viral RNA inside.</p>
+              </div>
+            </li>
+            <li class="bullet-item">
+              <span class="bullet-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </span>
+              <div class="bullet-text">
+                <h4>2. Reverse Transcription & Integration</h4>
+                <p>The virus converts its single-stranded RNA into double-stranded DNA using the reverse transcriptase enzyme, integrating itself directly into the host's genetic blueprint.</p>
+              </div>
+            </li>
+            <li class="bullet-item">
+              <span class="bullet-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </span>
+              <div class="bullet-text">
+                <h4>3. Replication & Budding</h4>
+                <p>The cell's machinery starts transcribing viral DNA, synthesizing viral proteins, and assembly. New immature viruses bud off, rupturing and disabling the CD4 cell.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <div style="background-color: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 30px; box-shadow: var(--shadow-sm); display: flex; justify-content: center; align-items: center;">
+          <!-- Scientific T-Cell Attack Vector SVG -->
+          <svg viewBox="0 0 240 240" width="100%" height="240px">
+            <!-- Healthy CD4 Helper Cell -->
+            <circle cx="120" cy="120" r="70" fill="var(--teal-light)" stroke="var(--teal)" stroke-width="3" stroke-dasharray="2,2"></circle>
+            <text x="120" y="125" text-anchor="middle" font-family="var(--font-display)" font-weight="700" fill="var(--teal)" font-size="12">CD4 HELPER CELL</text>
+            
+            <!-- Glycoproteins receptors -->
+            <circle cx="120" cy="48" r="5" fill="var(--primary)"></circle>
+            <line x1="120" y1="50" x2="120" y2="48" stroke="var(--primary)" stroke-width="2"></line>
+            
+            <circle cx="50" cy="120" r="5" fill="var(--primary)"></circle>
+            <line x1="50" y1="120" x2="48" y2="120" stroke="var(--primary)" stroke-width="2"></line>
+            
+            <!-- Approaching HIV Virion -->
+            <g transform="translate(180, 50)">
+              <circle cx="0" cy="0" r="22" fill="var(--red-light)" stroke="var(--red)" stroke-width="2"></circle>
+              <!-- RNA core -->
+              <path d="M-8,-5 Q-2,5 4,-6 T10,6" fill="none" stroke="var(--red)" stroke-width="2"></path>
+              <!-- Glycoprotein spike -->
+              <line x1="-22" y1="-5" x2="-29" y2="-7" stroke="var(--red)" stroke-width="2"></line>
+              <circle cx="-29" cy="-7" r="3" fill="var(--red)"></circle>
+              <line x1="-15" y1="15" x2="-22" y2="22" stroke="var(--red)" stroke-width="2"></line>
+              <circle cx="-22" cy="22" r="3" fill="var(--red)"></circle>
+              <text x="0" y="-28" text-anchor="middle" font-family="var(--font-display)" font-weight="700" fill="var(--red)" font-size="9">HIV VIRUS</text>
+            </g>
+
+            <!-- Attachment interaction -->
+            <path d="M120,48 L158,28" stroke="var(--red)" stroke-width="2" stroke-dasharray="4,4"></path>
+            <rect x="125" y="24" width="40" height="16" rx="4" fill="var(--red)" opacity="0.1"></rect>
+            <text x="145" y="35" text-anchor="middle" font-family="var(--font-body)" font-weight="700" fill="var(--red)" font-size="7">Gp120 BINDING</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIV VS AIDS COMPARISON -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <h2 class="section-title">HIV vs. AIDS: The Differences</h2>
+          <p class="section-subtitle">A clinical distinction. One is a viral agent; the other is a late-stage syndrome diagnosed by specific medical criteria.</p>
+        </div>
+
+        <div class="myth-fact-container" style="max-width: 900px; margin: 0 auto;">
+          <div class="myth-fact-card">
+            <!-- HIV side -->
+            <div class="myth-side" style="background-color: var(--teal-light); border-right: 1px solid var(--border-color);">
+              <h3 style="color: var(--teal);">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                HIV (The Virus)
+              </h3>
+              <p style="margin-bottom: 20px; font-weight: 500;">Human Immunodeficiency Virus</p>
+              <ul class="bullet-list" style="margin-top: 10px;">
+                <li class="bullet-item">
+                  <span class="bullet-icon" style="color: var(--teal);">✓</span>
+                  <div class="bullet-text"><p style="color: var(--text-primary);">An infectious virus that invades cells, replicating over years.</p></div>
+                </li>
+                <li class="bullet-item">
+                  <span class="bullet-icon" style="color: var(--teal);">✓</span>
+                  <div class="bullet-text"><p style="color: var(--text-primary);">A manageable condition. Standard treatments preserve cellular function.</p></div>
+                </li>
+                <li class="bullet-item">
+                  <span class="bullet-icon" style="color: var(--teal);">✓</span>
+                  <div class="bullet-text"><p style="color: var(--text-primary);">Diagnosed through standard antibody/antigen rapid blood tests.</p></div>
+                </li>
+              </ul>
+            </div>
+            
+            <!-- AIDS side -->
+            <div class="fact-side" style="background-color: var(--red-light);">
+              <h3 style="color: var(--red);">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                AIDS (The Clinical Stage)
+              </h3>
+              <p style="margin-bottom: 20px; font-weight: 500;">Acquired Immunodeficiency Syndrome</p>
+              <ul class="bullet-list" style="margin-top: 10px;">
+                <li class="bullet-item">
+                  <span class="bullet-icon" style="color: var(--red);">✓</span>
+                  <div class="bullet-text"><p style="color: var(--text-primary);">The advanced stage of HIV, characterized by severe immune failure.</p></div>
+                </li>
+                <li class="bullet-item">
+                  <span class="bullet-icon" style="color: var(--red);">✓</span>
+                  <div class="bullet-text"><p style="color: var(--text-primary);">Diagnosed when CD4 levels drop below 200 cells/mm³ or upon acquiring opportunistic infections.</p></div>
+                </li>
+                <li class="bullet-item">
+                  <span class="bullet-icon" style="color: var(--red);">✓</span>
+                  <div class="bullet-text"><p style="color: var(--text-primary);">Not a transmissible agent in itself. You transmit HIV, not AIDS.</p></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYMPTOM TRACKER TABS -->
+    <section class="section-alt symptom-section-wrapper">
+      <div class="container" style="max-width: 900px;">
+        <div class="section-title-wrapper">
+          <h2 class="section-title">Clinical Symptom Stages</h2>
+          <p class="section-subtitle">Understanding the clinical progression of symptoms over time when the infection remains untreated.</p>
+        </div>
+
+        <div class="infographic-wrapper">
+          <div class="info-tabs-nav">
+            <button class="info-tab-btn active" data-tab="sym-acute">Stage 1: Acute Infection</button>
+            <button class="info-tab-btn" data-tab="sym-latency">Stage 2: Chronic Latency</button>
+            <button class="info-tab-btn" data-tab="sym-aids">Stage 3: Advanced AIDS</button>
+          </div>
+
+          <!-- Tab 1 -->
+          <div class="info-tab-content active" id="sym-acute">
+            <div>
+              <h3 style="margin-bottom: 12px;">Stage 1: Acute Retroviral Syndrome</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 20px;">Occurs 2 to 4 weeks after initial exposure. During this phase, viral loads in the blood are extremely high, making transmission highly likely if unprotected behavior occurs.</p>
+              <div class="science-callout">
+                <h5>Common Symptoms</h5>
+                <p>Flu-like symptoms including fever, fatigue, swollen lymph nodes, sore throat, skin rashes, muscle aches, and night sweats. Often mistaken for a common cold or influenza.</p>
+              </div>
+            </div>
+            <div style="background-color: var(--bg-principal); border-radius: var(--radius-md); padding: 30px; text-align: center;">
+              <span style="font-size: 4rem; color: var(--red);">2-4</span>
+              <p style="font-family: var(--font-display); font-weight: 700; color: var(--text-primary);">WEEKS POST-EXPOSURE</p>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 8px;">Immune system responds with high antibody production.</p>
+            </div>
+          </div>
+
+          <!-- Tab 2 -->
+          <div class="info-tab-content" id="sym-latency">
+            <div>
+              <h3 style="margin-bottom: 12px;">Stage 2: Clinical Latency (Asymptomatic)</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 20px;">Also referred to as chronic HIV infection. During this stage, the virus replicates at low levels. People might experience no symptoms at all, but the virus is still active.</p>
+              <div class="science-callout" style="border-color: var(--primary);">
+                <h5>Important Note</h5>
+                <p>Without ART, this phase lasts 10 to 15 years. Under proper daily ART, individuals can remain in this stage indefinitely, leading a normal, healthy life expectancy with practically zero risk of transmitting the virus.</p>
+              </div>
+            </div>
+            <div style="background-color: var(--bg-principal); border-radius: var(--radius-md); padding: 30px; text-align: center;">
+              <span style="font-size: 4rem; color: var(--primary);">10+</span>
+              <p style="font-family: var(--font-display); font-weight: 700; color: var(--text-primary);">YEARS DURATION</p>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 8px;">Can be extended indefinitely with daily medication.</p>
+            </div>
+          </div>
+
+          <!-- Tab 3 -->
+          <div class="info-tab-content" id="sym-aids">
+            <div>
+              <h3 style="margin-bottom: 12px;">Stage 3: Advanced Diagnosis (AIDS)</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 20px;">If HIV is untreated, the immune system is severely compromised, leaving the body vulnerable to opportunistic infections (pneumonia, tuberculosis) and cancers.</p>
+              <div class="science-callout">
+                <h5>Clinical Diagnosis Criteria</h5>
+                <p>A CD4 cell count below 200 cells/mm³ (normal is 500-1500), or the development of one or more opportunistic conditions. Symptoms include rapid weight loss, chronic fever, extreme fatigue, and persistent immune issues.</p>
+              </div>
+            </div>
+            <div style="background-color: var(--bg-principal); border-radius: var(--radius-md); padding: 30px; text-align: center;">
+              <span style="font-size: 4rem; color: var(--red);">&lt;200</span>
+              <p style="font-family: var(--font-display); font-weight: 700; color: var(--text-primary);">CD4 COUNT CELLS/mm³</p>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 8px;">Critical vulnerability threshold to opportunistic diseases.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE PROGRESSION -->
+    <section class="section" id="timeline-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <h2 class="section-title">HIV Progression Timeline</h2>
+          <p class="section-subtitle">Contrasting the typical timeline of untreated HIV versus the healthy trajectory of treated HIV.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item timeline-left">
+            <div class="timeline-content">
+              <span class="timeline-time">Day 0 - Week 4</span>
+              <h3>Viral Exposure & Acute Phase</h3>
+              <p>The virus enters the bloodstream. T-cells drop briefly as the virus replicates rapidly, leading to temporary flu-like symptoms. Body begins building antibody responses.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item timeline-right">
+            <div class="timeline-content">
+              <span class="timeline-time">Month 3</span>
+              <h3>Seroconversion Window</h3>
+              <p>Antibodies reach detectable levels in the blood. Highly accurate diagnosis can now be performed using antigen/antibody laboratory screening tests.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item timeline-left">
+            <div class="timeline-content">
+              <span class="timeline-time">Years 1 - 10</span>
+              <h3>Latent Replication (No Treatment)</h3>
+              <p>Without medical intervention, the CD4 count steadily drops by 50-100 cells/mm³ annually, while the body slowly loses its pathogen defense capabilities.</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="timeline-item timeline-right">
+            <div class="timeline-content" style="border: 2px solid var(--teal); background-color: var(--teal-light);">
+              <span class="timeline-time">Indefinite Extension</span>
+              <h3>Antiretroviral Treatment (ART) Active</h3>
+              <p>Starting daily ART suppresses the virus to undetectable levels. CD4 counts recover, progression stops entirely, and life expectancy matches an uninfected person's.</p>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="timeline-item timeline-left">
+            <div class="timeline-content">
+              <span class="timeline-time">Years 10+</span>
+              <h3>Untreated Progression (AIDS)</h3>
+              <p>In the absence of ART, the CD4 count drops below 200 cells/mm³. Immune deficiency allows minor common infections to become life-threatening clinical issues.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Col 1 -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-ribbon">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width: 24px; height: 24px; color: var(--red);">
+              <path d="M12 2c-3.3 0-6 2.7-6 6 0 2.5 1.5 4.7 3.7 5.6L5.3 21c-.3.5-.1 1.1.4 1.4.2.1.4.1.6.1.4 0 .8-.2 1-.5l3.7-6.2 3.7 6.2c.2.3.6.5 1 .5.2 0 .4 0 .6-.1.5-.3.7-.9.4-1.4l-4.4-7.4c2.2-.9 3.7-3.1 3.7-5.6 0-3.3-2.7-6-6-6zm0 8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+            </svg>
+          </span>
+          <span class="logo-text">HIV Awareness Hub</span>
+        </a>
+        <p class="footer-desc">A premium educational platform promoting facts over myths. Our mission is to dispel misconceptions regarding viral transmission on plastics and surfaces, empowering students with verified medical virology.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2 -->
+      <div class="footer-column">
+        <h4>Awareness Pages</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home Portal</a></li>
+          <li><a href="about.html" class="footer-link">About HIV & AIDS</a></li>
+          <li><a href="plastic.html" class="footer-link">Plastics & Surfaces</a></li>
+          <li><a href="prevention.html" class="footer-link">Prevention Guide</a></li>
+          <li><a href="research.html" class="footer-link">Research Databases</a></li>
+          <li><a href="contact.html" class="footer-link">Emergency Support</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3 -->
+      <div class="footer-column">
+        <h4>Key Resources</h4>
+        <ul class="footer-links">
+          <li><a href="research.html?tab=brochures" class="footer-link">School Pamphlets</a></li>
+          <li><a href="research.html?tab=data" class="footer-link">Data Visualizations</a></li>
+          <li><a href="plastic.html#faq-section" class="footer-link">Surface Survival FAQs</a></li>
+          <li><a href="prevention.html#checklist-section" class="footer-link">Prevention Checklists</a></li>
+          <li><a href="about.html#timeline-section" class="footer-link">Progression Timelines</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4 -->
+      <div class="footer-column">
+        <h4>Contact & Support</h4>
+        <ul class="footer-links" style="color: hsl(215, 20%, 65%); font-size: 0.9rem; gap: 8px;">
+          <li>National Health Support Center</li>
+          <li>Helpdesk: <span style="color: white; font-weight: 600;">1-800-232-4636</span></li>
+          <li>Clinical Advisor: <a href="mailto:support@hivawarenesshub.org" style="color: var(--teal); text-decoration: underline;">support@hivawarenesshub.org</a></li>
+          <li>Center Location: Metro Healthcare Circle, Building B, Suite 400</li>
+        </ul>
+      </div>
+
+      <!-- Educational Disclaimer -->
+      <div class="footer-disclaimer-wrapper">
+        <h5 class="footer-disclaimer-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 18px; height: 18px;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          Educational & Scientific Disclaimer
+        </h5>
+        <p class="footer-disclaimer-text">The information presented on this website is for educational and public awareness purposes only. It is gathered from peer-reviewed scientific studies and public health resources including the WHO and CDC. This site does not constitute professional medical advice, diagnosis, or treatment. Consult a licensed healthcare provider for clinical counsel, diagnoses, or testing queries.</p>
+      </div>
+    </div>
+
+    <!-- Legal Section -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 HIV Awareness Hub. Dedicated to evidence-based healthcare education.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="contact.html">Help Desk</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Scroll back to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

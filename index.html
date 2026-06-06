@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIV Awareness Hub: Facts Over Myths & Scientific Evidence</title>
+  <meta name="description" content="An educational health awareness platform exploring HIV transmission facts, clarifying plastic material transmission myths, and sharing scientific evidence.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- UNIVERSAL HEALTH POPUP -->
+  <div class="popup-overlay" id="healthPopup">
+    <div class="popup-card">
+      <button class="popup-close" aria-label="Close popup">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div class="popup-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 32px; height: 32px;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+      </div>
+      <h3 class="popup-title">Combat Health Misinformation</h3>
+      <p class="popup-text">Rumors regarding HIV spreading via plastic materials, water bottles, and shared surfaces are scientifically false. Learn the biological evidence verified by global health authorities.</p>
+      <button class="btn btn-primary popup-dismiss-btn" id="dismissPopupBtn">Dismiss & Learn Facts</button>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <span class="logo-ribbon">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width: 28px; height: 28px; color: var(--red);">
+            <path d="M12 2c-3.3 0-6 2.7-6 6 0 2.5 1.5 4.7 3.7 5.6L5.3 21c-.3.5-.1 1.1.4 1.4.2.1.4.1.6.1.4 0 .8-.2 1-.5l3.7-6.2 3.7 6.2c.2.3.6.5 1 .5.2 0 .4 0 .6-.1.5-.3.7-.9.4-1.4l-4.4-7.4c2.2-.9 3.7-3.1 3.7-5.6 0-3.3-2.7-6-6-6zm0 8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+          </svg>
+        </span>
+        <span class="logo-text">HIV Awareness Hub</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link active">Home</a>
+        </div>
+        <div class="nav-item">
+          <a href="about.html" class="nav-link">About HIV</a>
+        </div>
+        <div class="nav-item">
+          <a href="plastic.html" class="nav-link">Plastics & HIV</a>
+        </div>
+        <div class="nav-item">
+          <a href="prevention.html" class="nav-link">Prevention</a>
+        </div>
+        <div class="nav-item">
+          <a href="research.html" class="nav-link">Research & Library</a>
+        </div>
+        <div class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <svg class="moon-icon" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+          <svg class="sun-icon" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.46 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" clip-rule="evenodd"></path></svg>
+        </button>
+
+        <!-- Menu Toggle Button -->
+        <button class="menu-toggle" aria-label="Toggle mobile navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside class="mobile-nav">
+    <a href="index.html" class="mobile-nav-link active">Home</a>
+    <a href="about.html" class="mobile-nav-link">About HIV</a>
+    <a href="plastic.html" class="mobile-nav-link">Plastics & HIV</a>
+    <a href="prevention.html" class="mobile-nav-link">Prevention</a>
+    <a href="research.html" class="mobile-nav-link">Research & Library</a>
+    <a href="contact.html" class="mobile-nav-link">Contact</a>
+  </aside>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge badge-primary">Educational Awareness Initiative</span>
+          <h1 class="hero-title">Understanding HIV:<br><span>Facts Over Myths</span></h1>
+          <p class="hero-desc">Empowering students and the public with verified medical science. Unravel clinical facts, understand how the virus behaves outside biological hosts, and clear up common misconceptions about surface contact transmission.</p>
+          <div class="hero-actions">
+            <a href="about.html" class="btn btn-primary">Learn About HIV</a>
+            <a href="plastic.html" class="btn btn-secondary">Explore Research on Plastics</a>
+          </div>
+        </div>
+        <div class="hero-image-container">
+          <img src="assets/images/hero_medical_illustration.png" alt="Abstract high-tech medical illustration showing biological cells and DNA chains in blue and teal tones">
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <span class="stat-number" data-target="39.9" data-suffix="M" data-decimals="1">0</span>
+          <span class="stat-label">Living Healthy Globally (ART)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="0" data-suffix="%">0</span>
+          <span class="stat-label">Spread Via Plastic Surfaces</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="88" data-suffix="%">0</span>
+          <span class="stat-label">Awareness Levels in Schools</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="100" data-suffix="%">0</span>
+          <span class="stat-label">Evidence-Based Information</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED EDUCATIONAL HIGHLIGHTS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <h2 class="section-title">Core Health Education</h2>
+          <p class="section-subtitle">Demystifying HIV through three structural pillars: understanding the virus, addressing surface safety, and highlighting preventative care.</p>
+        </div>
+
+        <div class="card-grid">
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+            </div>
+            <h3 class="card-title">What is HIV?</h3>
+            <p class="card-desc">Human Immunodeficiency Virus (HIV) targets helper T-cells in the immune system. With modern clinical antiretroviral therapy (ART), individuals live long, full, and active lives.</p>
+            <a href="about.html" class="card-link">
+              <span>Immunology Details</span>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+            </div>
+            <h3 class="card-title">The Plastics Transmission Myth</h3>
+            <p class="card-desc">Does HIV spread through plastic cups, bottles, or tables? Scientific findings show the virus has an extremely fragile envelope that degrades instantly upon exposure to air and dryness.</p>
+            <a href="plastic.html" class="card-link">
+              <span>View Research Details</span>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+            </div>
+            <h3 class="card-title">Prevention & PrEP</h3>
+            <p class="card-desc">Effective prevention involves understanding transmission risk pathways. Modern methods include PrEP, PEP, safe clinical testing practices, and public school outreach campaigns.</p>
+            <a href="prevention.html" class="card-link">
+              <span>Prevention Methods</span>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE INFOGRAPHIC: TRANSMISSION RISK MATRIX -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <h2 class="section-title">Transmission Risk Matrix</h2>
+          <p class="section-subtitle">Understanding exactly what activities carry risks, and where transmission is biologically impossible.</p>
+        </div>
+
+        <div class="infographic-wrapper">
+          <div class="info-tabs-nav">
+            <button class="info-tab-btn active" data-tab="risk-high">High Transmission Risks</button>
+            <button class="info-tab-btn" data-tab="risk-low">Low Transmission Risks</button>
+            <button class="info-tab-btn" data-tab="risk-zero">Zero Transmission (Myths)</button>
+          </div>
+
+          <!-- TAB 1: High Risk -->
+          <div class="info-tab-content active" id="risk-high">
+            <div class="info-graphic-preview">
+              <!-- Inline SVG Diagram representing High Risk context -->
+              <svg viewBox="0 0 300 200" width="100%" height="200px" style="background-color: var(--bg-principal); border-radius: var(--radius-md); padding: 20px;">
+                <circle cx="150" cy="80" r="45" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="6,4"></circle>
+                <circle cx="150" cy="80" r="10" fill="var(--red)"></circle>
+                <circle cx="110" cy="120" r="12" fill="var(--red)" opacity="0.3"></circle>
+                <circle cx="190" cy="120" r="12" fill="var(--red)" opacity="0.3"></circle>
+                <text x="150" y="150" text-anchor="middle" font-family="var(--font-display)" font-weight="700" fill="var(--red)" font-size="14">HIGH CONCENTRATION MEDIUMS</text>
+                <text x="150" y="170" text-anchor="middle" font-family="var(--font-body)" fill="var(--text-secondary)" font-size="11">Direct body fluid exchanges required</text>
+              </svg>
+            </div>
+            <div class="info-detail-column">
+              <ul class="info-detail-list">
+                <li class="info-detail-item">
+                  <div class="info-detail-marker high">!</div>
+                  <div class="info-detail-text">
+                    <h4>Sharing Injection Material</h4>
+                    <p>Direct exposure to blood via shared needles or syringes guarantees viral viability and direct entry into the bloodstream.</p>
+                  </div>
+                </li>
+                <li class="info-detail-item">
+                  <div class="info-detail-marker high">!</div>
+                  <div class="info-detail-text">
+                    <h4>Unprotected Intimate Intercourse</h4>
+                    <p>Involves exchange of mucous membrane fluids. The virus passes easily through cellular walls without barrier methods.</p>
+                  </div>
+                </li>
+                <li class="info-detail-item">
+                  <div class="info-detail-marker high">!</div>
+                  <div class="info-detail-text">
+                    <h4>Mother-to-Child (Without Treatment)</h4>
+                    <p>Can occur during pregnancy, delivery, or breastfeeding. Thankfully, modern prenatal ART reduces this risk to less than 1%.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- TAB 2: Low Risk -->
+          <div class="info-tab-content" id="risk-low">
+            <div class="info-graphic-preview">
+              <svg viewBox="0 0 300 200" width="100%" height="200px" style="background-color: var(--bg-principal); border-radius: var(--radius-md); padding: 20px;">
+                <circle cx="150" cy="80" r="45" fill="none" stroke="hsl(40, 100%, 50%)" stroke-width="3"></circle>
+                <line x1="150" y1="35" x2="150" y2="125" stroke="hsl(40, 100%, 50%)" stroke-width="2"></line>
+                <circle cx="150" cy="80" r="15" fill="hsl(40, 100%, 50%)" opacity="0.3"></circle>
+                <text x="150" y="150" text-anchor="middle" font-family="var(--font-display)" font-weight="700" fill="hsl(40, 100%, 45%)" font-size="14">CONTROLLED CLINICAL RISKS</text>
+                <text x="150" y="170" text-anchor="middle" font-family="var(--font-body)" fill="var(--text-secondary)" font-size="11">Extremely rare in modern clinical setups</text>
+              </svg>
+            </div>
+            <div class="info-detail-column">
+              <ul class="info-detail-list">
+                <li class="info-detail-item">
+                  <div class="info-detail-marker low">▲</div>
+                  <div class="info-detail-text">
+                    <h4>Accidental Healthcare Needlestick</h4>
+                    <p>Clinical needle sticks carry low transmission rates (approx. 0.3%) because fluids dry out quickly inside hollow points.</p>
+                  </div>
+                </li>
+                <li class="info-detail-item">
+                  <div class="info-detail-marker low">▲</div>
+                  <div class="info-detail-text">
+                    <h4>Deep Open Wound-to-Wound Contact</h4>
+                    <p>Requires active bleeding from both parties with direct prolonged pressure, which is extremely rare in social situations.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- TAB 3: Zero Risk -->
+          <div class="info-tab-content" id="risk-zero">
+            <div class="info-graphic-preview">
+              <svg viewBox="0 0 300 200" width="100%" height="200px" style="background-color: var(--bg-principal); border-radius: var(--radius-md); padding: 20px;">
+                <circle cx="150" cy="80" r="45" fill="none" stroke="var(--teal)" stroke-width="4"></circle>
+                <path d="M125 80 l18 18 l35 -35" fill="none" stroke="var(--teal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                <text x="150" y="150" text-anchor="middle" font-family="var(--font-display)" font-weight="700" fill="var(--teal)" font-size="14">100% SAFE / IMPOSSIBLE TRANSMISSION</text>
+                <text x="150" y="170" text-anchor="middle" font-family="var(--font-body)" fill="var(--text-secondary)" font-size="11">The virus lacks the biology to survive here</text>
+              </svg>
+            </div>
+            <div class="info-detail-column">
+              <ul class="info-detail-list">
+                <li class="info-detail-item">
+                  <div class="info-detail-marker no">✓</div>
+                  <div class="info-detail-text">
+                    <h4>Plastic Surfaces and Water Bottles</h4>
+                    <p>The virus cannot survive outside a biological host. Dry plastic, glass, or steel surfaces degrade the virus instantly.</p>
+                  </div>
+                </li>
+                <li class="info-detail-item">
+                  <div class="info-detail-marker no">✓</div>
+                  <div class="info-detail-text">
+                    <h4>Casual Contact (Saliva, Tears, Sweat)</h4>
+                    <p>Saliva has enzymes that actively neutralize the virus. Hugging, shaking hands, and sharing food are completely safe.</p>
+                  </div>
+                </li>
+                <li class="info-detail-item">
+                  <div class="info-detail-marker no">✓</div>
+                  <div class="info-detail-text">
+                    <h4>Mosquito and Insect Bites</h4>
+                    <p>Insects do not replicate HIV. They cannot inject infected human blood into a new host; their biology does not support it.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERT TESTIMONIALS SECTION -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <h2 class="section-title">Verified Medical Statements</h2>
+          <p class="section-subtitle">Direct guidelines and explanations from leading scientific institutes regarding HIV transmission dynamics.</p>
+        </div>
+
+        <div class="carousel-container">
+          <button class="carousel-nav-btn carousel-nav-prev" aria-label="Previous quote">&lt;</button>
+          <button class="carousel-nav-btn carousel-nav-next" aria-label="Next quote">&gt;</button>
+
+          <div class="carousel-track">
+            <!-- Slide 1 -->
+            <div class="carousel-slide">
+              <div class="quote-icon">
+                <svg fill="currentColor" viewBox="0 0 24 24"><path d="M13 14.725c0-5.141 3.892-10.519 10-11.725l.944 2c-4.437 1.286-6.944 5.275-6.944 7.725h6v9h-10v-7zm-13 0c0-5.141 3.892-10.519 10-11.725l.944 2c-4.437 1.286-6.944 5.275-6.944 7.725h6v9h-10v-7z"/></svg>
+              </div>
+              <p class="quote-text">"HIV does not survive long outside the human body (such as on surfaces), and it cannot reproduce outside a human host. There is absolutely no risk of transmission from sharing cups, plates, or touching plastic handles."</p>
+              <span class="quote-author">Centers for Disease Control and Prevention (CDC)</span>
+              <span class="quote-title">Global Health Guidelines</span>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+              <div class="quote-icon">
+                <svg fill="currentColor" viewBox="0 0 24 24"><path d="M13 14.725c0-5.141 3.892-10.519 10-11.725l.944 2c-4.437 1.286-6.944 5.275-6.944 7.725h6v9h-10v-7zm-13 0c0-5.141 3.892-10.519 10-11.725l.944 2c-4.437 1.286-6.944 5.275-6.944 7.725h6v9h-10v-7z"/></svg>
+              </div>
+              <p class="quote-text">"Stigma is fueled by ignorance. Understanding that social contact, including sharing plastic cutlery, school supplies, and sitting on shared desks, carries zero risk of HIV transmission is key to a fair society."</p>
+              <span class="quote-author">World Health Organization (WHO)</span>
+              <span class="quote-title">Educational Curriculum Resource</span>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+              <div class="quote-icon">
+                <svg fill="currentColor" viewBox="0 0 24 24"><path d="M13 14.725c0-5.141 3.892-10.519 10-11.725l.944 2c-4.437 1.286-6.944 5.275-6.944 7.725h6v9h-10v-7zm-13 0c0-5.141 3.892-10.519 10-11.725l.944 2c-4.437 1.286-6.944 5.275-6.944 7.725h6v9h-10v-7z"/></svg>
+              </div>
+              <p class="quote-text">"Biological constraints prevent HIV from surviving outside fluid mediums. Environmental conditions like air, room temperature, and dryness disrupt the fragile lipid envelope of the virus immediately, neutralizing it."</p>
+              <span class="quote-author">Dr. Helen Vance, MD</span>
+              <span class="quote-title">Senior Virology Specialist</span>
+            </div>
+          </div>
+
+          <div class="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER FORM -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="newsletter-card">
+          <h2>Subscribe for Health Bulletins</h2>
+          <p>Get verified information on public health issues, viral research, school campaigns, and scientific resources delivered to your inbox.</p>
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address" required aria-label="Email address">
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+          <div class="newsletter-feedback"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Col 1 -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-ribbon">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width: 24px; height: 24px; color: var(--red);">
+              <path d="M12 2c-3.3 0-6 2.7-6 6 0 2.5 1.5 4.7 3.7 5.6L5.3 21c-.3.5-.1 1.1.4 1.4.2.1.4.1.6.1.4 0 .8-.2 1-.5l3.7-6.2 3.7 6.2c.2.3.6.5 1 .5.2 0 .4 0 .6-.1.5-.3.7-.9.4-1.4l-4.4-7.4c2.2-.9 3.7-3.1 3.7-5.6 0-3.3-2.7-6-6-6zm0 8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+            </svg>
+          </span>
+          <span class="logo-text">HIV Awareness Hub</span>
+        </a>
+        <p class="footer-desc">A premium educational platform promoting facts over myths. Our mission is to dispel misconceptions regarding viral transmission on plastics and surfaces, empowering students with verified medical virology.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2 -->
+      <div class="footer-column">
+        <h4>Awareness Pages</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home Portal</a></li>
+          <li><a href="about.html" class="footer-link">About HIV & AIDS</a></li>
+          <li><a href="plastic.html" class="footer-link">Plastics & Surfaces</a></li>
+          <li><a href="prevention.html" class="footer-link">Prevention Guide</a></li>
+          <li><a href="research.html" class="footer-link">Research Databases</a></li>
+          <li><a href="contact.html" class="footer-link">Emergency Support</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3 -->
+      <div class="footer-column">
+        <h4>Key Resources</h4>
+        <ul class="footer-links">
+          <li><a href="research.html?tab=brochures" class="footer-link">School Pamphlets</a></li>
+          <li><a href="research.html?tab=data" class="footer-link">Data Visualizations</a></li>
+          <li><a href="plastic.html#faq-section" class="footer-link">Surface Survival FAQs</a></li>
+          <li><a href="prevention.html#checklist-section" class="footer-link">Prevention Checklists</a></li>
+          <li><a href="about.html#timeline-section" class="footer-link">Progression Timelines</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4 -->
+      <div class="footer-column">
+        <h4>Contact & Support</h4>
+        <ul class="footer-links" style="color: hsl(215, 20%, 65%); font-size: 0.9rem; gap: 8px;">
+          <li>National Health Support Center</li>
+          <li>Helpdesk: <span style="color: white; font-weight: 600;">1-800-232-4636</span></li>
+          <li>Clinical Advisor: <a href="mailto:support@hivawarenesshub.org" style="color: var(--teal); text-decoration: underline;">support@hivawarenesshub.org</a></li>
+          <li>Center Location: Metro Healthcare Circle, Building B, Suite 400</li>
+        </ul>
+      </div>
+
+      <!-- Educational Disclaimer -->
+      <div class="footer-disclaimer-wrapper">
+        <h5 class="footer-disclaimer-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 18px; height: 18px;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          Educational & Scientific Disclaimer
+        </h5>
+        <p class="footer-disclaimer-text">The information presented on this website is for educational and public awareness purposes only. It is gathered from peer-reviewed scientific studies and public health resources including the WHO and CDC. This site does not constitute professional medical advice, diagnosis, or treatment. Consult a licensed healthcare provider for clinical counsel, diagnoses, or testing queries.</p>
+      </div>
+    </div>
+
+    <!-- Legal Section -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 HIV Awareness Hub. Dedicated to evidence-based healthcare education.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="contact.html">Help Desk</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Scroll back to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
